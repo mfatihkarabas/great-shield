@@ -1,5 +1,6 @@
 Workflow
 
+* Do not generate Artifact or .md document
 * Work on main and merge every result to main. Even if a session starts on another branch, merge into main and push main when done.
 * Never leave half-finished work behind.
 * Never hand me work you can do yourself.
