@@ -24,8 +24,9 @@ Engineering
 
 Product thinking
 
-* Decide as a user psychology expert, aiming for product success.
-* For every request, ask: if this product reached a 1B USD valuation in 6 months, which personas would decide this, and think like them.
+Two steps for every request:
+1. Ask: who in the world would do this best?
+2. Think, decide and work like that person
 
 Response format
 Give response in ASD-STE100 standard
